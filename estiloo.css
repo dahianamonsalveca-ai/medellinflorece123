@@ -1,0 +1,687 @@
+*{
+  box-sizing: content-box;
+}
+  /* Adaptar en celular */
+@media (max-width: 600px) {
+  .carousel-track img {
+    height: 200px;
+  }
+}
+
+header {
+  background-color: #71ee58;
+  padding: 10px 20px;
+}
+
+#logo {
+  align-items: center;
+  display: flex;
+  column-gap: 14px;
+}
+
+#logo img {
+  width: 150px;
+  height: auto;
+
+}
+
+
+
+@import url("https://fonts.googleapis.com/css2?family=Agbalumo&display=swap");
+
+@font-face {
+  font-family: "titulosferiaAgbalumo";
+  src: url(fonts/Agbalumo-Regular.ttf) format("truetype");
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Agbalumo&family=Syne:wght@400..800&display=swap");
+
+@font-face {
+  font-family: "parrafosferia";
+  src: url(fonts/Syne-VariableFont_wght.ttf) format("truetype");
+
+}
+
+
+/*cjsdchnsncoijnviodnfikjdviodvgi*/
+
+.mainmenu {
+  position: relative;
+}
+
+/* Ocultamos el menú en móviles */
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: none; /* oculto por defecto */
+  background: #eee;
+  position: absolute;
+  top: 40px;
+  right: 0;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.menu-list li {
+  border-bottom: 1px solid #ccc;
+}
+
+.menu-list li:last-child {
+  border-bottom: none;
+}
+
+.menu-list li a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+.menu-list li a:hover {
+  background: #ddd;
+}
+
+.menu-toggle {
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Mostrar menú y ocultar botón en pantallas grandes */
+@media (min-width: 768px) {
+  .menu-toggle {
+    display: none;
+  }
+
+  .menu-list {
+    display: flex !important;
+    position: static;
+    background: transparent;
+    width: auto;
+    border: none;
+  }
+
+  .menu-list li {
+    border: none;
+    margin-right: 20px;
+  }
+
+  .menu-list li a {
+    padding: 10px 0;
+    color: #000;
+  }
+
+  .menu-list li a:hover {
+    background: none;
+    color: #007BFF;
+  }
+}
+
+/* Clase para mostrar el menú cuando se activa */
+.menu-list.active {
+  display: block;
+}
+/*fsdjfijiohjihfuihdoijoidjuifbdbfhefu*/
+
+body {
+  margin: 0;
+  background-color: #fff;
+
+}
+
+h1,
+h2,
+h4,
+h5 {
+  font-family: "titulosferiaAgbalumo";
+}
+
+p,
+h3 {
+  font-family: "parrafosferia";
+}
+
+.carrusel {
+  width: 90%;
+  max-width: 100px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.slides {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  animation: slide 16s infinite;
+}
+
+.slides img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+/* --- Animación automática --- */
+@keyframes slide {
+  0% {
+    margin-left: 0;
+  }
+
+  20% {
+    margin-left: 0;
+  }
+
+  25% {
+    margin-left: -100%;
+  }
+
+  45% {
+    margin-left: -100%;
+  }
+
+  50% {
+    margin-left: -200%;
+  }
+
+  70% {
+    margin-left: -200%;
+  }
+
+  75% {
+    margin-left: -300%;
+  }
+
+  95% {
+    margin-left: -300%;
+  }
+
+  100% {
+    margin-left: 0;
+  }
+}
+
+.primero {
+  background-color: #ffe6d7;
+  text-align: center;
+  padding: 20px 15px;
+
+}
+
+.primero p {
+  margin: 0 0 10px 0;
+
+}
+
+.primero a:link,
+a:visited {
+  /*conoce aquí la programación*/
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  text-decoration: underline;
+
+}
+
+footer a:hover {
+  color: rgb(75, 74, 74);
+}
+
+.primero img {
+  width: 15%;
+  height: auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+article {
+  display: flex;
+  background-color: #6cabff;
+  column-gap: 10px;
+  margin-bottom: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.texto {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.texto h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+article img {
+  width: 30%;
+  height: auto;
+}
+
+footer {
+  background-color: #71ee58;
+  display: flex;
+  column-gap: 10px;
+  font-size: small;
+
+}
+
+footer img {
+  width: 5%;
+  height: 5%;
+  padding: 10px;
+}
+
+#loguito {
+  /*para que el loguito del footer quede parejo con los íconos ya que predeterminadamente tiene un tamaño menor*/
+  width: 12%;
+  height: 15%;
+}
+
+
+/* Tablet (desktops, 992px and up)+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+@media (min-width: 992px) {
+
+  #logo {
+    column-gap: 20%;
+  }
+
+  .primero {
+    /*primer cosito beige con la fecha a un lado, */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+    text-align: center;
+    column-gap: 5px;
+  }
+
+  .flex {
+    display: flex;
+    column-gap: 20px;
+  }
+
+  .wrap {
+    flex-wrap: wrap;
+  }
+
+  article {
+    /*con este hicimos que en la medida tablet se dividieran en 2, creando un div con id= article solo para desfile y vehículos, luego ese mismo id pero sono abarcando trovas y fondas, conciertos quedó fuera de ese id */
+    min-height: 20px;
+    width: 46%;
+  }
+
+  article img {
+    width: 30%;
+    height: auto;
+  }
+
+  .mainmenu ul {
+    background-color: #ffe6d7;
+    list-style: none;
+    margin: 0;
+    padding: 0%;
+    display: flex;
+    justify-content: space-around;
+  }
+
+  .mainmenu ul li {
+    margin: 5px;
+  }
+
+  .mainmenu a:link {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+  }
+
+  .mainmenu a:visited {
+    color: #ea9a40;
+  }
+
+  .mainmenu a:hover {
+    background-color: #ea9a40;
+    color: #ffffff;
+  }
+
+
+  .concierto {
+
+    background-color: #6cabff;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    column-gap: 10px;
+  }
+
+  .concierto img {
+    width: 30%;
+    height: auto;
+
+  }
+
+  footer {
+    justify-content: space-around
+  }
+
+}
+
+/*cierra el @media de tablet*/
+
+/* Extra large devices (large desktops, 1200px and up){{{{{ñññññññññññññññññññññññññ*/
+@media (min-width: 1200px) {
+
+  #logo {
+    align-items: center;
+    display: flex;
+    column-gap: 30%;
+  }
+
+  .mainmenu ul {
+    background-color: #ffe6d7;
+    list-style: none;
+    margin: 0;
+    padding: 0%;
+    display: flex;
+
+    justify-content: space-around;
+  }
+
+  .mainmenu ul li {
+    margin: 5px;
+  }
+
+  .mainmenu a:link {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+  }
+
+  .mainmenu a:visited {
+    color: #ea9a40;
+  }
+
+  .mainmenu a:hover {
+    background-color: #ea9a40;
+    color: #ffffff;
+  }
+
+  .flex {
+    display: flex;
+    padding: 2px;
+    /*separación de los article horizontalmente x*/
+    column-gap: 1%;
+    /*separación de los article verticalmente y*/
+    margin: 10px;
+  }
+
+  .flex img {
+    width: 60%;
+    height: 50%;
+  }
+
+  .concierto {
+    margin: 10px;
+  }
+
+  article {
+    text-align: center;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    /* ordena vertical */
+    align-items: center;
+    /* centra la imagen y el texto */
+    justify-content: flex-start;
+  }
+
+  article img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    /*separa la imagen del texto */
+  }
+
+  footer {
+    justify-content: space-around
+  }
+
+}
+
+/*cierra formato pc página de inicio************************************/
+
+/*inicia PÁGINA: PLANEA TU VIAJE*************/
+@media (max-width: 600px) {
+  /*formato celular planea tu viaje*/
+}
+
+.introduccion {
+  background-color: #fff7f1;
+  padding: 20px;
+  text-align: center;
+
+}
+
+.transporte {
+  margin: 20px;
+}
+
+.fotosmetro {
+  display: grid;
+  /*convierte un contenedor en una rejilla flexible (o cuadrícula), permite organizar los elementos en filas y columnas de manera controlada.*/
+  grid-template-columns: repeat(2, 1fr);
+  /* define cantidad de columnas y tamaños, en este caso dos columnas iguales */
+  width: 100%;
+
+}
+
+.transporte img {
+  width: 100%;
+  height: auto;
+}
+
+.infometro {
+  margin: 20px;
+}
+
+.infometro a {
+  color: #000;
+}
+
+.lineasdelmetro {
+  margin: 20px;}
+
+.rutas {
+  background-color: #71ee58;
+  flex-direction: column;
+  text-align: left;
+  align-items: flex-start;
+  padding: 10px;
+}
+
+.rutas ul {
+  list-style: none;
+  column-count: 2;
+  font-family: parrafosferia;
+}
+
+@media (min-width: 600px) and (max-width: 1200px) {
+  /*tablet planea tu viajeeeeeeeeeeeeeeeeeeeeeee*/
+
+
+
+  .rutas:nth-child(2) {
+    grid-column: span 2;
+    /* El cuadro desfile de silleterosocupa todo el ancho */
+
+  }
+
+}
+
+@media (min-width: 1200px) { /*pc planea tu viajeeeeeeeeeeeeeee*/
+
+  .fotosmetro {
+    grid-template-columns: repeat(4, 1fr);
+    width: 100%;          /* que ocupen todo el ancho del espacio asignado */
+    height: 50%;
+  }
+ 
+
+  .lineasdelmetro {
+    display: flex;
+    column-gap: 10px;
+    align-items: center;
+    padding: 10px;
+
+  }
+
+  .lineasdelmetro h2 {
+    margin-left: 15px;
+  }
+}
+
+/* ==========================
+   PÁGINA: PROGRAMACIÓN
+   ========================== */
+
+.bodyprogramacion {
+  background-color: #fff7f1;
+  margin: 0;
+  font-family: "parrafosferia";
+}
+
+/* Encabezado de la sección */
+.encabezadoprogramacion {
+  background-color: #ffe6d7;
+  text-align: center;
+  padding: 30px 15px;
+  color: #000;
+}
+
+.encabezadoprogramacion h2 {
+  font-family: "titulosferiaAgbalumo";
+  color: #000000;
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.encabezadoprogramacion p {
+  font-size: 1.1em;
+}
+
+/* Cronograma general */
+.cronograma {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 30px 20px;
+}
+
+/* Cada día */
+.dia {
+  background-color: #6cabff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  color: #000;
+  transition: transform 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 80%;
+}
+
+.dia:hover {
+  transform: scale(1.02);
+}
+
+.dia h3 {
+  color: #060606;
+  font-family: "titulosferiaAgbalumo";
+  margin-bottom: 10px;
+}
+
+/* --- Aquí está la clave --- */
+.dia img {
+  width: 100%;
+  max-width: 350px;
+  height: 220px; /* mismo alto para todas */
+  border-radius: 15px;
+  margin-bottom: 10px;
+  object-fit: cover; /* recorta proporcionalmente sin deformar */
+  object-position: center; /* centra el recorte */
+}
+
+.dia ul {
+  list-style: none;
+  padding-left: 0;
+  width: 100%;
+}
+
+.dia ul li {
+  background-color: #71ee58;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 10px;
+  color: #000;
+  font-size: 0.95em;
+}
+
+/* --------------------------
+   Celular
+   -------------------------- */
+@media (max-width: 600px) {
+  .cronograma {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+
+  .dia {
+    padding: 15px;
+  }
+
+  .dia img {
+    max-width: 100%;
+    height: 200px; /* más compacto para celular */
+  }
+}
+
+/* --------------------------
+   Tablet
+   -------------------------- */
+@media (min-width: 601px) and (max-width: 1200px) {
+  .cronograma {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 30px;
+  }
+
+  .dia img {
+    max-width: 320px;
+    height: 220px;
+  }
+}
+
+/* --------------------------
+   PC
+   -------------------------- */
+@media (min-width: 1201px) {
+  .cronograma {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 50px 100px;
+  }
+}
